@@ -1,49 +1,115 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My Portfolio</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tharun | ECE Student & Developer</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
 
-    <header>
-        <h1>Hi, I'm Your Tharun 👋</h1>
-        <p>ECE Student | Aspiring Developer</p>
-    </header>
+<nav class="navbar">
+    <a href="#" class="logo">THARUN<span>.</span></a>
+    <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
 
-    <section>
-        <h2>About Me</h2>
-        <p>
-            I am an Electronics and Communication Engineering
-            student interested in technology, programming
-            and innovative projects.
+<header class="hero">
+    <div class="hero-content">
+        <p class="tag">ECE STUDENT | ASPIRING DEVELOPER</p>
+        <h1>Hi, I'm <span>Tharun.</span></h1>
+        <h2>Building ideas into reality.</h2>
+        <p class="intro">
+            Electronics and Communication Engineering student
+            passionate about programming, technology and
+            innovative real-world solutions.
         </p>
-    </section>
+        <div class="hero-buttons">
+            <a href="#projects" class="btn">Explore My Work</a>
+            <a href="#contact" class="btn-outline">Contact Me</a>
+        </div>
+    </div>
 
-    <section>
-        <h2>My Skills</h2>
-        <p>C | C++ | Python | HTML | CSS | Arduino</p>
-    </section>
+    <div class="profile">
+        <img src="profile.jpg" alt="Tharun - Profile Photo">
+    </div>
+</header>
 
-    <section>
-        <h2>My Projects</h2>
-        <h3>BusBuddy</h3>
-        <p>A smart local bus tracking website.</p>
+<section id="about">
+    <p class="tag">GET TO KNOW ME</p>
+    <h2>About <span>Me</span></h2>
+    <p>
+        I am an Electronics and Communication Engineering student
+        interested in software development, embedded systems and
+        emerging technologies. I enjoy learning new skills,
+        exploring creative ideas and developing practical projects.
+        My goal is to become a skilled engineer and build technology
+        that solves real-world problems.
+    </p>
+</section>
 
-        <h3>EV Charging Safety</h3>
-        <p>An intelligent EV charging protection project.</p>
-    </section>
+<section id="skills">
+    <p class="tag">WHAT I WORK WITH</p>
+    <h2>Technical <span>Skills</span></h2>
+    <div class="skill-grid">
+        <div class="skill-card">C Programming</div>
+        <div class="skill-card">C++</div>
+        <div class="skill-card">Python</div>
+        <div class="skill-card">HTML</div>
+        <div class="skill-card">CSS</div>
+        <div class="skill-card">Arduino</div>
+        <div class="skill-card">Problem Solving</div>
+        <div class="skill-card">Embedded Systems</div>
+    </div>
+</section>
 
-    <section>
-        <h2>Contact Me</h2>
-        <p>Email: tharunvs2307@gmail.com</p>
-        <p>GitHub: https://github.com/tharunvs2307-pixel**
-    </section>
+<section id="projects">
+    <p class="tag">WHAT I'VE BUILT</p>
+    <h2>Featured <span>Projects</span></h2>
 
-    <footer>
-        <p>© 2026 My Portfolio</p>
-    </footer>
+    <div class="project-grid">
+        <div class="project-card">
+            <div class="project-number">01 / WEB DEVELOPMENT</div>
+            <h3>BusBuddy</h3>
+            <p>A smart local bus tracking platform designed to
+            help passengers track buses and plan their journeys.</p>
+            <span>HTML · CSS · JavaScript · Leaflet</span>
+        </div>
+
+        <div class="project-card">
+            <div class="project-number">02 / HARDWARE & SAFETY</div>
+            <h3>EV Charging Safety</h3>
+            <p>An intelligent EV charging protection concept
+            designed to monitor temperature and disconnect
+            charging during unsafe conditions.</p>
+            <span>Arduino · Sensors · Relay</span>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <p class="tag">LET'S CONNECT</p>
+    <h2>Contact <span>Me</span></h2>
+    <p>Have an idea or opportunity? Let's connect and create something meaningful.</p>
+    <a href="mailto:tharunvs2307@gmail.com" class="btn">Email Me</a>
+    <p>
+        GitHub:
+        <a href="https://github.com/tharunvs2307-pixel" target="_blank">
+            Visit My GitHub
+        </a>
+    </p>
+</section>
+
+<footer>
+    <p>Designed & Built by Tharun | © 2026</p>
+</footer>
 
 </body>
 </html>
